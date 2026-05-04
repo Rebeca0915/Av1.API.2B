@@ -1,0 +1,173 @@
+body {
+    background: linear-gradient(135deg, #001636, #011e3b);
+    color: white;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        repeating-linear-gradient(
+            120deg,
+            rgba(4, 63, 83, 0.15) 0px,
+            rgba(173, 216, 230, 0.15) 2px,
+            transparent 2px,
+            transparent 40px
+        );
+    pointer-events: none;
+}
+
+/* 🏆 TÍTULO (CORRIGIDO) */
+h1 {
+    color: gold;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 0 0 12px gold;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 10; /* garante que fique acima */
+}
+
+/* 📐 CONTAINER */
+.container {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+/* 📏 MAIS ESPAÇO ENTRE CARDS */
+.row {
+    row-gap: 70px;
+}
+
+/* 📦 COLUNAS */
+.row > div {
+    display: flex;
+    padding: 0 20px;
+}
+
+/* 📦 CARD */
+.card {
+    background: linear-gradient(180deg, #01152c, #012a55);
+    border: 3px solid gold;
+    border-radius: 30px;
+
+    width: 100%;
+    min-height: 420px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px;
+    padding-top: 100px;
+
+    position: relative;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 0 15px gold;
+}
+
+/* 🖼️ IMAGEM AJUSTADA (MENOS INVASIVA) */
+.card img {
+    width: 170px;
+    height: 170px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    border: 4px solid gold;
+
+    position: absolute;
+    top: -60px; /* antes estava muito alto */
+
+    background-color: black;
+}
+
+/* 🧾 TEXTO */
+.card h5 {
+    margin-top: 90px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: gold;
+    text-align: center;
+}
+
+.card p {
+    color: #ddd;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* 🟡 BOTÃO */
+.btn-warning {
+    background-color: gold;
+    border: none;
+    color: black;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.btn-warning:hover {
+    background-color: #ffd700;
+}
+
+/* 🔍 PÁGINA DE DETALHES */
+.detalhes-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.detalhes-card {
+    background: linear-gradient(180deg, #01152c, #012a55);
+    border: 3px solid gold;
+    border-radius: 25px;
+
+    max-width: 700px;
+    width: 100%;
+
+    padding: 30px;
+    text-align: center;
+
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+/* 🖼️ IMAGEM GRANDE */
+.detalhes-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid gold;
+    margin-bottom: 20px;
+}
+
+/* 🏷️ NOME */
+.detalhes-nome {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+/* 📄 INFOS */
+.detalhes-info {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* 🔙 BOTÃO VOLTAR */
+.btn-voltar {
+    margin-top: 20px;
+}
